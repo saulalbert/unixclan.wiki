@@ -1,6 +1,6 @@
-chat2calite should take an input file as a parameter and convert a CHAT file into CHAT-CA-Lite.
+chat2calite (https://github.com/saulalbert/unixclan/projects/2) should take an input file as a parameter and convert a CHAT file into CHAT-CA-Lite.
 
-Symbols should be converted as follows:
+Symbols should be converted as follows (this list is a starting point for documentation):
 
 * ◉loudness markers◉ should be converted into caps i.e. LOUDNESS MARKERS
     * within-w◉ord◉ loudness markers should be converted into within wORD caps.
