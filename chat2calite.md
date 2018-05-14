@@ -1,4 +1,4 @@
-chat2calite (https://github.com/saulalbert/unixclan/projects/2) should take an input file as a parameter and convert a CHAT file into CHAT-CA-Lite.
+chat2calite takes an input file as a parameter and convert a CHAT file into CHAT-CA-Lite.
 
 Symbols should be converted as follows (this list is a starting point for documentation):
 
