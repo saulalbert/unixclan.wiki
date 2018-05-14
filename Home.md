@@ -5,3 +5,5 @@ It adds to the existing repository of utility scripts in the UnixCLAN system (se
 The goal is to enable conversation analysts who are used to working with Jeffersonian transcription to create and edit files using CLAN, then to convert them into machine-readable CHAT files with a minimum of adaptation.
 
 The two utilities are [[chat2calite]] and [[calite2chat]], the intention is that they should allow bidirectional conversion between these two formats.
+
+There are test files in the work folder
