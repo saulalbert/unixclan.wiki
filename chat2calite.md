@@ -2,6 +2,6 @@ chat2calite (https://github.com/saulalbert/unixclan/projects/2) should take an i
 
 Symbols should be converted as follows (this list is a starting point for documentation):
 
-* ◉loudness markers◉ should be converted into caps i.e. LOUDNESS MARKERS
+* ◉loudness markers◉ should be converted into caps i.e. LOUDNESS MARKERS ([see issue](https://github.com/saulalbert/unixclan/issues/2))
     * within-w◉ord◉ loudness markers should be converted into within wORD caps.
-* CHAT overlap markers should be converted into l/rceil/l/rfloor characters
+* CHAT overlap markers should be converted into l/rceil/l/rfloor characters ([see issue](https://github.com/saulalbert/unixclan/issues/3))
